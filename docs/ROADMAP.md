@@ -12,11 +12,14 @@ Os documentos registram as decisões aprovadas e os pontos em aberto. A aprovaç
 
 A documentação da FYA-01 e os complementos da FYA-01.1 receberam aprovação definitiva.
 
+## FYA-02 — Inicialização do projeto Godot
+
+A inicialização técnica do projeto Godot foi concluída e recebeu aprovação definitiva.
+
 ## Etapas futuras
 
 Todas as etapas abaixo estão pendentes. Elas representam o planejamento atual e poderão ser subdivididas após aprovação.
 
-- FYA-02 — Inicialização do projeto Godot.
 - FYA-03 — Laboratório artístico de Londres.
 - FYA-04 — Protótipo jogável.
 - FYA-05 — Validação artística e otimização.
