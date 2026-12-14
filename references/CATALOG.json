@@ -1,0 +1,473 @@
+{
+  "versao": 1,
+  "referencias": [
+    {
+      "id": "FYA-REF-LINE-ART",
+      "nome": "Diretrizes de Line Art",
+      "categoria": "line_art",
+      "origem": "Direção artística, decisões FYA-03A.6",
+      "aplicabilidade": "geral",
+      "homologacao": "diretriz_aprovada",
+      "uso": "positivo",
+      "caracteristicas": [
+        "traço fino e delicado",
+        "interiores brancos",
+        "sem sombras ou preenchimentos tonais"
+      ],
+      "finalidade": "Definir linguagem visual e critérios de rejeição.",
+      "consultar_em": [
+        "composicao",
+        "reconstrucao_regional",
+        "animais",
+        "coloracao"
+      ],
+      "armazenamento": "repositorio",
+      "caminho": "docs/ART_DIRECTION.md",
+      "localizacao": null,
+      "disponibilidade": "disponivel_no_checkout",
+      "restricoes": "Texto do projeto para consulta e versionamento autorizado.",
+      "sha256": null
+    },
+    {
+      "id": "FYA-REF-PERSPECTIVA",
+      "nome": "Perspectiva e profundidade",
+      "categoria": "perspective",
+      "origem": "Pipeline oficial e direção artística",
+      "aplicabilidade": "geral",
+      "homologacao": "diretriz_aprovada",
+      "uso": "positivo",
+      "caracteristicas": [
+        "fachadas frontais",
+        "veículos de lado",
+        "profundidade por sobreposição e escala",
+        "nitidez entre planos"
+      ],
+      "finalidade": "Manter a geometria e leitura coerentes.",
+      "consultar_em": [
+        "composicao",
+        "reconstrucao_regional",
+        "validacao"
+      ],
+      "armazenamento": "repositorio",
+      "caminho": "docs/MAP_PRODUCTION_PIPELINE.md",
+      "localizacao": null,
+      "disponibilidade": "disponivel_no_checkout",
+      "restricoes": "Texto do projeto para consulta e versionamento autorizado.",
+      "sha256": null
+    },
+    {
+      "id": "FYA-REF-ANIMAIS",
+      "nome": "Proporção, anatomia e camuflagem",
+      "categoria": "animals",
+      "origem": "Direção artística, decisões FYA-03A.6",
+      "aplicabilidade": "geral",
+      "homologacao": "diretriz_aprovada_sem_animais_individuais_homologados",
+      "uso": "positivo",
+      "caracteristicas": [
+        "anatomia simples e estilizada",
+        "apoio e gravidade plausíveis",
+        "oclusão legível",
+        "traço fino sem textura de pelagem"
+      ],
+      "finalidade": "Planejar animais individualmente no contexto.",
+      "consultar_em": [
+        "animais"
+      ],
+      "armazenamento": "repositorio",
+      "caminho": "docs/ART_DIRECTION.md",
+      "localizacao": null,
+      "disponibilidade": "disponivel_no_checkout",
+      "restricoes": "Texto do projeto para consulta e versionamento autorizado.",
+      "sha256": null
+    },
+    {
+      "id": "FYA-REF-COLORACAO",
+      "nome": "Coloração progressiva por áreas orgânicas",
+      "categoria": "coloring",
+      "origem": "Direção artística e pipeline oficial",
+      "aplicabilidade": "geral",
+      "homologacao": "diretriz_aprovada_sem_paleta_visual_homologada",
+      "uso": "positivo",
+      "caracteristicas": [
+        "preservação de contornos",
+        "áreas seguem arquitetura e geografia"
+      ],
+      "finalidade": "Planejar a transição do animal para a área e para o mapa.",
+      "consultar_em": [
+        "coloracao"
+      ],
+      "armazenamento": "repositorio",
+      "caminho": "docs/MAP_PRODUCTION_PIPELINE.md",
+      "localizacao": null,
+      "disponibilidade": "disponivel_no_checkout",
+      "restricoes": "Texto do projeto para consulta e versionamento autorizado.",
+      "sha256": null
+    },
+    {
+      "id": "FYA-REF-NITIDEZ-EMBARCACAO",
+      "nome": "Embarcação, parâmetro de nitidez",
+      "categoria": "sharpness",
+      "origem": "FYA-03A.7, referência preservada na FYA-04.2.3.3 e citada nos prompts da FYA-04.2.4",
+      "aplicabilidade": "geral",
+      "homologacao": "parametro_qualitativo_de_nitidez",
+      "uso": "positivo",
+      "caracteristicas": [
+        "contorno do gato na janela",
+        "arestas limpas",
+        "traço delicado"
+      ],
+      "finalidade": "Usar a imagem original como referência de definição em todos os planos.",
+      "consultar_em": [
+        "composicao",
+        "reconstrucao_regional",
+        "validacao"
+      ],
+      "armazenamento": "privado",
+      "caminho": "art_direction/sharpness/FYA-03A.7_Embarcacao.png",
+      "localizacao": null,
+      "disponibilidade": "verificada_na_FYA-04.2.4.1",
+      "restricoes": "Arte privada. Consultar somente a nitidez; o barco e os gatos da amostra não são modelos de inserção.",
+      "sha256": "42000380a0d276fb5cd336dd2e2f34bcd423851652ac2d5218bf38d523ff4a2f"
+    },
+    {
+      "id": "FYA-LON-MESTRA",
+      "nome": "Composição expandida homologada",
+      "categoria": "composition",
+      "origem": "FYA-04.1.1, recuperada na FYA-04.2.3.3",
+      "aplicabilidade": "london",
+      "homologacao": "homologada",
+      "uso": "positivo",
+      "caracteristicas": [
+        "1774 × 887 px",
+        "identidade londrina",
+        "densidade arquitetônica",
+        "distribuição entre planos"
+      ],
+      "finalidade": "Fixar enquadramento e geometria dos recortes.",
+      "consultar_em": [
+        "composicao",
+        "reconstrucao_regional",
+        "animais",
+        "coloracao"
+      ],
+      "armazenamento": "privado",
+      "caminho": "maps/london/01_Composicao_Expandida.png",
+      "localizacao": null,
+      "disponibilidade": "verificada_na_FYA-04.2.4.1",
+      "restricoes": "Arte de produção do projeto. Preservar o original e manter fora do Git público.",
+      "sha256": "d558b181d41d35142054a851434c1595a92eed743bd0dc66b7c5086cad6d0a18"
+    },
+    {
+      "id": "FYA-LON-INTEGRACAO-AF",
+      "nome": "Integração A–F de referência",
+      "categoria": "composition",
+      "origem": "FYA-04.2.3.3, recuperação seletiva verificada",
+      "aplicabilidade": "london",
+      "homologacao": "homologada_fase_anterior",
+      "uso": "historico",
+      "caracteristicas": [
+        "alfa de cobertura",
+        "35,77%",
+        "6489 × 3244 px"
+      ],
+      "finalidade": "Comparar preservação e avanço entre lotes.",
+      "consultar_em": [
+        "validacao"
+      ],
+      "armazenamento": "privado",
+      "caminho": "maps/london/FYA-04.2.3_Integracao_Parcial_HD.png",
+      "localizacao": null,
+      "disponibilidade": "verificada_na_FYA-04.2.4.1",
+      "restricoes": "Arte de produção do projeto. Preservar o original e manter fora do Git público.",
+      "sha256": "c2551adb7ebece4d3ba419d83e24bc5fa7d039f4e0a50306fc51c0732e27720b"
+    },
+    {
+      "id": "FYA-LON-INTEGRACAO-AK",
+      "nome": "Integração A–J e parte de K",
+      "categoria": "composition",
+      "origem": "FYA-04.2.4, pacote incremental homologado para aproveitamento",
+      "aplicabilidade": "london",
+      "homologacao": "homologada_para_aproveitamento_acabamento_pendente",
+      "uso": "positivo",
+      "caracteristicas": [
+        "67,79% de cobertura",
+        "alfa marca as lacunas",
+        "acabamento de emendas pendente"
+      ],
+      "finalidade": "Usar como base vigente para preparar o próximo lote.",
+      "consultar_em": [
+        "reconstrucao_regional",
+        "validacao"
+      ],
+      "armazenamento": "privado",
+      "caminho": "maps/london/FYA-04.2.4_Integracao_Parcial.png",
+      "localizacao": null,
+      "disponibilidade": "verificada_na_FYA-04.2.4.1",
+      "restricoes": "Arte de produção do projeto. Preservar o original e manter fora do Git público.",
+      "sha256": "e5024e1ea87a683e8a0a93be2dfd84ac0a761e009ee271aaaff1710ac22fb7bc"
+    },
+    {
+      "id": "FYA-LON-PLANO-PRIMEIRO",
+      "nome": "Primeiro plano a 4×",
+      "categoria": "sharpness",
+      "origem": "FYA-04.2.4, pacote incremental homologado para aproveitamento",
+      "aplicabilidade": "london",
+      "homologacao": "evidencia_de_revisao_do_lote",
+      "uso": "diagnostico",
+      "caracteristicas": [
+        "vitrines e esquadrias",
+        "veículos em perfil",
+        "degraus de friso a revisar"
+      ],
+      "finalidade": "Comparar mestra e integrações na mesma janela de câmera.",
+      "consultar_em": [
+        "reconstrucao_regional",
+        "validacao"
+      ],
+      "armazenamento": "privado",
+      "caminho": "maps/london/04_Plano_1_4x.png",
+      "localizacao": null,
+      "disponibilidade": "verificada_na_FYA-04.2.4.1",
+      "restricoes": "Arte de produção do projeto. Preservar o original e manter fora do Git público.",
+      "sha256": "eec1c2f3f9e0d001907bc9d4e042c858d618b368610eca4906f4f30c91a70e78"
+    },
+    {
+      "id": "FYA-LON-PLANO-INTERMEDIARIO",
+      "nome": "Plano intermediário a 4×",
+      "categoria": "sharpness",
+      "origem": "FYA-04.2.4, pacote incremental homologado para aproveitamento",
+      "aplicabilidade": "london",
+      "homologacao": "evidencia_de_revisao_do_lote",
+      "uso": "diagnostico",
+      "caracteristicas": [
+        "viaduto e vegetação",
+        "lacuna do trem",
+        "comparação a 4×"
+      ],
+      "finalidade": "Comparar mestra e integrações na mesma janela de câmera.",
+      "consultar_em": [
+        "reconstrucao_regional",
+        "validacao"
+      ],
+      "armazenamento": "privado",
+      "caminho": "maps/london/04_Plano_2_4x.png",
+      "localizacao": null,
+      "disponibilidade": "verificada_na_FYA-04.2.4.1",
+      "restricoes": "Arte de produção do projeto. Preservar o original e manter fora do Git público.",
+      "sha256": "f8a367dc3ef8eefa04d11fc0d435738bf96244b69f73847b65436716b33de2e7"
+    },
+    {
+      "id": "FYA-LON-PLANO-DISTANTE",
+      "nome": "Plano distante a 4×",
+      "categoria": "sharpness",
+      "origem": "FYA-04.2.4, pacote incremental homologado para aproveitamento",
+      "aplicabilidade": "london",
+      "homologacao": "evidencia_de_revisao_do_lote",
+      "uso": "diagnostico",
+      "caracteristicas": [
+        "London Eye",
+        "escala natural dos monumentos",
+        "legibilidade a 4×"
+      ],
+      "finalidade": "Comparar mestra e integrações na mesma janela de câmera.",
+      "consultar_em": [
+        "reconstrucao_regional",
+        "validacao"
+      ],
+      "armazenamento": "privado",
+      "caminho": "maps/london/04_Plano_3_4x.png",
+      "localizacao": null,
+      "disponibilidade": "verificada_na_FYA-04.2.4.1",
+      "restricoes": "Arte de produção do projeto. Preservar o original e manter fora do Git público.",
+      "sha256": "25b81d550ad5b54e970604b7cca059290f543b2837a0e391d7cdde9c1b24c9e8"
+    },
+    {
+      "id": "FYA-LON-L-EMENDA",
+      "nome": "L, viaduto ferroviário",
+      "categoria": "perspective",
+      "origem": "FYA-04.2.4, pacote incremental homologado para aproveitamento",
+      "aplicabilidade": "london",
+      "homologacao": "excluida_da_integracao",
+      "uso": "negativo",
+      "caracteristicas": [
+        "junção com A–F rejeitada",
+        "trem e casario desencontrados"
+      ],
+      "finalidade": "Diagnosticar a borda que exige recuperação.",
+      "consultar_em": [
+        "validacao"
+      ],
+      "armazenamento": "privado",
+      "caminho": "maps/london/03_Revisao_L.png",
+      "localizacao": null,
+      "disponibilidade": "verificada_na_FYA-04.2.4.1",
+      "restricoes": "Arte de produção do projeto. Preservar o original e manter fora do Git público.",
+      "sha256": "64561fa02f55fc9c963b9d35a50c6ae3bfb224860172e18b33b50ff339a99683"
+    },
+    {
+      "id": "FYA-REF-03A6-CONJUNTO",
+      "nome": "Sete imagens prioritárias da FYA-03A.6",
+      "categoria": "animals",
+      "origem": "Briefing e documentação da FYA-03A.6",
+      "aplicabilidade": "geral",
+      "homologacao": "prioridade_registrada_sem_homologacao_individual_verificavel",
+      "uso": "positivo",
+      "caracteristicas": [
+        "traço",
+        "estilização",
+        "proporções e integração dos gatos"
+      ],
+      "finalidade": "Recuperar as imagens originais antes de aplicar o conjunto como referência visual.",
+      "consultar_em": [
+        "composicao",
+        "animais"
+      ],
+      "armazenamento": "historico",
+      "caminho": null,
+      "localizacao": "Histórico da FYA-03A.6; nomes individuais e binários não confirmados",
+      "disponibilidade": "imagem_indisponivel",
+      "restricoes": "Consultar somente para a finalidade registrada. Distribuição da imagem sujeita a confirmação da origem e dos direitos.",
+      "sha256": null
+    },
+    {
+      "id": "FYA-LON-03A5-ESCALA",
+      "nome": "Panorama anterior para escala de câmera",
+      "categoria": "composition",
+      "origem": "FYA-03A.5, entrega Cats in London Art Review",
+      "aplicabilidade": "london",
+      "homologacao": "referencia_secundaria_restrita",
+      "uso": "positivo",
+      "caracteristicas": [
+        "distância de câmera",
+        "abrangência urbana"
+      ],
+      "finalidade": "Consultar somente enquadramento e escala.",
+      "consultar_em": [
+        "composicao"
+      ],
+      "armazenamento": "historico",
+      "caminho": null,
+      "localizacao": "Entrega histórica FYA-03A.5-Cats-in-London-Art-Review.zip",
+      "disponibilidade": "imagem_indisponivel",
+      "restricoes": "Consultar somente para a finalidade registrada. Distribuição da imagem sujeita a confirmação da origem e dos direitos.",
+      "sha256": null
+    },
+    {
+      "id": "FYA-LON-03A2-BRACKEN",
+      "nome": "Bracken Viaduct, proposta C",
+      "categoria": "perspective",
+      "origem": "FYA-03A.2, estudo panorâmico",
+      "aplicabilidade": "london",
+      "homologacao": "referencia_evolutiva",
+      "uso": "historico",
+      "caracteristicas": [
+        "perspectiva",
+        "escala relativa",
+        "linguagem de traços"
+      ],
+      "finalidade": "Documentar a evolução artística.",
+      "consultar_em": [
+        "composicao"
+      ],
+      "armazenamento": "historico",
+      "caminho": null,
+      "localizacao": "Histórico FYA-03A.2, proposta C",
+      "disponibilidade": "imagem_indisponivel",
+      "restricoes": "Consultar somente para a finalidade registrada. Distribuição da imagem sujeita a confirmação da origem e dos direitos.",
+      "sha256": null
+    },
+    {
+      "id": "FYA-LON-03A-COLORACAO",
+      "nome": "Amostra técnica de duas áreas orgânicas",
+      "categoria": "coloring",
+      "origem": "FYA-03A, estudo técnico de Cats in London",
+      "aplicabilidade": "london",
+      "homologacao": "aprovacao_tecnica_sem_aprovacao_artistica",
+      "uso": "historico",
+      "caracteristicas": [
+        "duas áreas orgânicas",
+        "variantes técnicas"
+      ],
+      "finalidade": "Consultar como estudo técnico de coloração.",
+      "consultar_em": [
+        "coloracao"
+      ],
+      "armazenamento": "historico",
+      "caminho": null,
+      "localizacao": "Entrega histórica FYA-03A; nome do arquivo não confirmado",
+      "disponibilidade": "imagem_indisponivel",
+      "restricoes": "Consultar somente para a finalidade registrada. Distribuição da imagem sujeita a confirmação da origem e dos direitos.",
+      "sha256": null
+    },
+    {
+      "id": "FYA-LON-03A6-LIMITE",
+      "nome": "Composição FYA-03A.6 e limite de nitidez",
+      "categoria": "sharpness",
+      "origem": "FYA-03A.6, entrega para homologação",
+      "aplicabilidade": "london",
+      "homologacao": "sem_homologacao_artistica",
+      "uso": "negativo",
+      "caracteristicas": [
+        "fundo reamostrado",
+        "diferença de nitidez e integração"
+      ],
+      "finalidade": "Detectar a perda de nitidez causada por ampliação do raster.",
+      "consultar_em": [
+        "validacao"
+      ],
+      "armazenamento": "historico",
+      "caminho": null,
+      "localizacao": "FYA-03A.6_Cats_in_London_Line_Art.png",
+      "disponibilidade": "imagem_indisponivel",
+      "restricoes": "Consultar somente para a finalidade registrada. Distribuição da imagem sujeita a confirmação da origem e dos direitos.",
+      "sha256": null
+    },
+    {
+      "id": "FYA-LON-03B-EMENDAS",
+      "nome": "Ensaios de emendas FYA-03B.1 e FYA-03B.2",
+      "categoria": "sharpness",
+      "origem": "Histórico FYA-03B.1 e FYA-03B.2",
+      "aplicabilidade": "london",
+      "homologacao": "adocao_global_nao_aprovada",
+      "uso": "negativo",
+      "caracteristicas": [
+        "deslocamento de molduras e cornijas",
+        "ondulação de meio-fio"
+      ],
+      "finalidade": "Reconhecer limitações de transferência de um ensaio local ao mapa integral.",
+      "consultar_em": [
+        "validacao"
+      ],
+      "armazenamento": "historico",
+      "caminho": null,
+      "localizacao": "Entregas históricas FYA-03B.1 e FYA-03B.2",
+      "disponibilidade": "imagem_indisponivel",
+      "restricoes": "Consultar somente para a finalidade registrada. Distribuição da imagem sujeita a confirmação da origem e dos direitos.",
+      "sha256": null
+    },
+    {
+      "id": "FYA-REF-HIDDEN-CATS",
+      "nome": "Hidden Cats, referência de gênero",
+      "categoria": "line_art",
+      "origem": "Nukearts; referência em docs/GAME_DESIGN.md",
+      "aplicabilidade": "geral",
+      "homologacao": "referencia_de_genero",
+      "uso": "consulta_externa",
+      "caracteristicas": [
+        "traço",
+        "busca visual"
+      ],
+      "finalidade": "Consultar princípios gerais de traço e busca visual.",
+      "consultar_em": [
+        "composicao",
+        "animais"
+      ],
+      "armazenamento": "externo",
+      "caminho": null,
+      "localizacao": "https://store.steampowered.com/search/?term=Hidden+Cats",
+      "disponibilidade": "consulta_externa_sem_imagem_local",
+      "restricoes": "Obra de terceiros. Somente consulta; sem redistribuição de mídia ou reprodução de composição, interface, personagens ou arte.",
+      "sha256": null
+    }
+  ]
+}

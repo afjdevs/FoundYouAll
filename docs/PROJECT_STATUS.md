@@ -3,11 +3,10 @@
 ## Ponto de retomada
 
 - Projeto da AFJ Devs, repositório público `afjdevs/FoundYouAll`. Primeiro protótipo completo planejado para Android, Cats in London.
-- Último marco artístico aprovado para continuidade: **FYA-04.2.3**. A aprovação cobre o reaproveitamento das regiões A–F e a nitidez entre planos para continuar a produção. A arte-mestra integral e a homologação Android ainda estão pendentes.
-- Etapa atual: **FYA-04.2.3.1 — Consolidação metodológica e checkpoint de segurança**, em revisão.
-- Próxima etapa planejada: **FYA-04.2.4 — Reconstrução regional em lote ampliado**. Aguardar autorização expressa.
-- Branch observada: `work`. Último commit conhecido e base do checkpoint: `20a69434443bfe004c7dbef7b94caf64c4fe5884`, `feat: initialize Found You All Godot project`.
-- Na entrada, `ART_DIRECTION.md`, `GAME_DESIGN.md`, `ROADMAP.md` e `TECHNICAL_DECISIONS.md` tinham alterações locais. O checkpoint preserva a revisão atual desses quatro documentos, atualiza `AGENTS.md` e adiciona este estado, o pipeline e as ferramentas. As alterações ficam na working tree.
+- Último marco artístico aprovado para aproveitamento: **FYA-04.2.4**, com **67,79%** de cobertura. A–J e parte de K estão homologadas para aproveitamento. L foi preservada para recuperação posterior. O acabamento global e a homologação no Android permanecem pendentes.
+- **FYA-04.2.3.3** validou a recuperação seletiva. **FYA-04.2.4.1** prepara a [biblioteca de referências](../references/README.md) para revisão e versionamento autorizado.
+- Próxima etapa: **FYA-04.2.5**, sujeita à autorização expressa da Direção.
+- Branch observada: `work`. HEAD publicado: `565a341dca4df406a2db0f48d58ae8001f817af7`. A base histórica do checkpoint FYA-04.2.3.1 foi `20a69434443bfe004c7dbef7b94caf64c4fe5884`.
 
 ## Fontes oficiais para consulta
 
@@ -27,6 +26,8 @@ Os caminhos abaixo são relativos ao diretório extraído do checkpoint.
 
 A integração parcial A–F preserva A+B corrigida e cobre **35,8%** da composição descontadas as sobreposições. A tela de trabalho tem 6489 × 3244 px. A referência global de 12288 × 6144 px é experimental. O sistema de coordenadas e as máscaras estão em `privado/FYA-04.2.3/09_Coordenadas_Regionais_Atualizadas.json` e no script de encaixe. Ferramentas portáveis ficam em `tools/map_production/`. Os arquivos confirmam a produção e as medidas. As aprovações de continuidade foram comunicadas pela direção e estão registradas neste checkpoint.
 
+A montagem vigente é a referência privada `FYA-LON-INTEGRACAO-AK`, identificada no [catálogo](../references/CATALOG.json). O lote incremental da FYA-04.2.4 acompanha nativos, máscaras, coordenadas, scripts e pranchas.
+
 ## Backup e restauração
 
 Recuperar `FoundYouAll-FYA-04.2.3-Production-Checkpoint.zip` da entrega privada FYA-04.2.3.1, ou reunir todas as partes descritas no `RESTORE_AND_RESUME.md` que acompanha o pacote. Usar o manifesto de hashes e o commit-base identificado. Uma cópia do código-base para consulta offline acompanha o pacote. Restaurar o overlay `repo/` num checkout isolado da base e manter `privado/` ao lado. O backup e seus recursos privados ficam fora do repositório. A pasta de downloads da sessão é apenas o local da entrega. Guardar uma cópia privada independente para garantir recuperação posterior.
@@ -36,9 +37,9 @@ Recuperar `FoundYouAll-FYA-04.2.3-Production-Checkpoint.zip` da entrega privada 
 - Reconstrução integral, acabamento das pequenas diferenças entre fachadas, linhas de passeio e frisos, e junção das bordas pendentes. Manter a escala natural e a nitidez distante.
 - Nenhum dos 50 gatos definitivos foi aprovado individualmente ou inserido nessa composição. A coloração, as animações, o áudio, a jogabilidade e a preparação técnica de distribuição ainda estão pendentes.
 - Tamanho, memória, desempenho, zoom, proporções de tela, orientação e instalação offline ainda requerem validação Android. Asset Delivery e Billing continuam hipóteses de integração.
-- Nenhum arquivo essencial para reproduzir a montagem atual está indisponível. Seed e parâmetros internos de geração do ImageGen não estão disponíveis. Os PNGs nativos preservados permitem reproduzir a integração.
-- A verificação de restauração foi local e isolada. Uma nova sessão do Codex ainda precisa demonstrar a recuperação, quando autorizada.
+- A montagem incremental da FYA-04.2.4 foi reproduzida na sessão de produção. A disponibilidade de seus insumos deve ser conferida a cada retomada. Seed e parâmetros internos de geração do ImageGen não estão disponíveis. Os PNGs nativos preservados permitem reproduzir a integração.
+- A recuperação seletiva foi homologada. A continuidade dos binários da biblioteca depende de uma cópia privada acessível ao executor. O catálogo registra referências históricas ainda sem arquivo recuperado.
 
 ## Critérios de retomada
 
-Confirmar o commit-base e o estado de Git, verificar os hashes privados e consultar o pipeline. Reproduzir pelo menos uma integração e comparar os pixels com o resultado preservado. Revisar os cortes e projetos pendentes em suas coordenadas globais. A FYA-04.2.4 depende da autorização da direção. Neste checkpoint, o escopo é documentação, preservação e validação de recuperação. Operações remotas de Git, implementação, regeneração e publicação dependem de autorização própria.
+Confirmar o HEAD e o estado do Git, consultar o catálogo e o pipeline e verificar os hashes dos insumos privados. Verificar a reprodução e a preservação dos pixels da integração vigente quando restaurada. Revisar as áreas pendentes em suas coordenadas globais. A FYA-04.2.5 depende da autorização expressa da Direção.

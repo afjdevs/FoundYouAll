@@ -9,6 +9,7 @@
 - Antes de implementar, consulte os documentos oficiais em `docs/`, incluindo o [design do jogo](docs/GAME_DESIGN.md), a [direção artística](docs/ART_DIRECTION.md), as [decisões técnicas](docs/TECHNICAL_DECISIONS.md) e o [roteiro](docs/ROADMAP.md).
 - Respeite as decisões aprovadas. Mantenha hipóteses e propostas como tais até receber autorização para adotá-las.
 - Trabalhe em etapas pequenas, controladas e verificáveis. Aguarde aprovação antes de avançar para uma nova etapa.
+- Antes de elaborar prompts ou executar produção artística, consulte a [biblioteca de referências](references/README.md) e selecione os IDs pertinentes no [catálogo](references/CATALOG.json). Localize e examine os originais disponíveis, registre as referências consultadas e usadas e recupere os arquivos privados pelas fontes autorizadas antes de reportar ausência.
 - Consulte as skills relevantes do AFJ Devs — Game Development Toolkit.
 
 ## Validação e relato

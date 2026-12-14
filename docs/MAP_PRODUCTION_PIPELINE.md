@@ -6,6 +6,8 @@ Esta é a metodologia preliminar aprovada para continuar a produção. O resulta
 
 Priorizar excelência artística, identidade original, consistência e qualidade acima da quantidade. Trabalhar em lotes pequenos, reaproveitar os recursos e procedimentos aprovados e evitar repetir ensaios sem mudança de hipótese. Registrar separadamente decisões aprovadas, hipóteses técnicas, propostas e medições. A direção aprova a composição integral, a continuidade e o acabamento da arte regional, cada animal no contexto, a coloração, os recursos sonoros e a experiência final no aparelho. A autorização de um lote só abrange seu escopo.
 
+Antes de cada briefing artístico, a Gerência consulta a [biblioteca](../references/README.md), indica IDs, caminhos e atributos a usar e avalia a entrega conforme as diretrizes. A Execução localiza e verifica os arquivos, examina as imagens, registra quais foram consultadas e usadas e inclui novas referências homologadas no catálogo. A Direção autoriza mudanças estratégicas, gastos, versionamento e publicação. O [catálogo](../references/CATALOG.json) distingue padrões positivos, exemplos negativos e estudos para diagnóstico.
+
 ## 2. Definição do mapa
 
 Escolher a cidade ou temática, uma única espécie por mapa e os marcos que expressem a cultura local. Usar arquitetura, ruas, comércio, vegetação e transporte para ligar os marcos à exploração. Elaborar uma composição integral em Line Art, com pontos plausíveis de descoberta em todos os planos. Em Cats in London, a composição expandida FYA-04.1.1 foi homologada. Elizabeth Tower, London Eye, o ônibus de dois andares e a Guarda Real fazem parte dessa identidade. A composição aprovada fixa as relações espaciais antes do recorte regional.

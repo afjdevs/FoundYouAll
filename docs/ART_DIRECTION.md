@@ -14,6 +14,10 @@ A ilustração é panorâmica, em 2D, detalhada e com aparência de desenho manu
 
 A arquitetura 2D é estilizada e simplificada, com contornos pretos extremamente finos, delicados e uniformes, interiores brancos e riqueza obtida pela composição. O mapa terá composição original. As decisões expressas da FYA-03A.6 prevalecem sobre as novas referências, seguidas da documentação compatível. As sete novas imagens são prioritárias para traço, estilização, gatos e integração. A FYA-03A.5 serve exclusivamente de referência secundária para distância de câmera, escala geral e abrangência urbana.
 
+## Biblioteca de referências
+
+A [biblioteca de referências](../references/README.md) e o [catálogo](../references/CATALOG.json) são as fontes para seleção de imagens por etapa. Use a composição homologada para geometria e, para nitidez, consulte a imagem da embarcação (`FYA-REF-NITIDEZ-EMBARCACAO`). A referência da embarcação se aplica exclusivamente à definição dos contornos. Exemplos negativos e estudos históricos servem à revisão dentro da finalidade registrada.
+
 ## Identidade cultural e geográfica
 
 Cada mapa deve ter identidade cultural, arquitetônica e geográfica imediatamente reconhecível, inclusive para quem não conhece seu título. Integrar marcos, arquitetura, transporte e figuras culturais à vida urbana e aos percursos de exploração. Uma interpretação condensada pode reorganizar a geografia real e deve preservar as características reconhecíveis dos elementos representados.
@@ -81,7 +85,7 @@ Na FYA-03A.8, a candidata à primeira homologação é uma composição integral
 
 ## Produção regional atual
 
-A composição integral expandida da FYA-04.1.1 é a referência homologada de Cats in London. A–F estão aprovadas para reaproveitamento, juntamente com a nitidez entre os planos para dar continuidade à produção. Pequenas imperfeições nas emendas seguem para acabamento. Trabalhar por limites naturais, manter proporções e contornos finos e comparar primeiro plano, intermediário e distante sob a mesma câmera. As divisões são instrumentos de produção e não definem áreas de coloração nem limitam trajetórias. A aprovação individual dos 50 animais será feita sobre imagens contextualizadas em seus esconderijos. Consulte o [pipeline de produção](MAP_PRODUCTION_PIPELINE.md).
+A composição integral expandida da FYA-04.1.1 é a referência homologada de Cats in London. A–J e parte de K estão aprovadas para reaproveitamento após a FYA-04.2.4, com cobertura de 67,79%. L permanece preservada para recuperação posterior. Pequenas imperfeições nas emendas seguem para acabamento. Trabalhar por limites naturais, manter proporções e contornos finos e comparar primeiro plano, intermediário e distante sob a mesma câmera. As divisões são instrumentos de produção e não definem áreas de coloração nem limitam trajetórias. A aprovação individual dos 50 animais será feita sobre imagens contextualizadas em seus esconderijos. Consulte o [pipeline de produção](MAP_PRODUCTION_PIPELINE.md).
 
 Todo cenário precisa da aprovação explícita do desenvolvedor nos cinco pontos abaixo para ser considerado definitivo.
 
