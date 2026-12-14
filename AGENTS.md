@@ -2,6 +2,10 @@
 
 ## Documentação e decisões
 
+- No início de cada sessão, leia [PROJECT_STATUS.md](docs/PROJECT_STATUS.md) e [MAP_PRODUCTION_PIPELINE.md](docs/MAP_PRODUCTION_PIPELINE.md). Confira o HEAD, as alterações locais e a presença dos recursos privados antes de retomar.
+- Em checkpoints autorizados, atualize o estado do projeto, as referências aos recursos e o procedimento de recuperação. Preserve originais, scripts de origem e alterações existentes.
+- Mantenha os recursos artísticos de produção, referências e backups privados fora do checkout público. Confirme o escopo autorizado antes de versionar.
+
 - Antes de implementar, consulte os documentos oficiais em `docs/`, incluindo o [design do jogo](docs/GAME_DESIGN.md), a [direção artística](docs/ART_DIRECTION.md), as [decisões técnicas](docs/TECHNICAL_DECISIONS.md) e o [roteiro](docs/ROADMAP.md).
 - Respeite as decisões aprovadas. Mantenha hipóteses e propostas como tais até receber autorização para adotá-las.
 - Trabalhe em etapas pequenas, controladas e verificáveis. Aguarde aprovação antes de avançar para uma nova etapa.
